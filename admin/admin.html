@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estoque - Reposição (Admin)</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header-interno">
+      <h1>Reposição de estoque</h1>
+      <a href="index.html" class="link-volta">← Voltar</a>
+    </header>
+
+    <p class="titulo-secao">Atualizar quantidade em estoque</p>
+    <div id="msgFlash"></div>
+    <form class="form-reposicao" id="formReposicao">
+      <label for="selMarca">Marca</label>
+      <select id="selMarca" required></select>
+      <label for="selPeca">Peça</label>
+      <select id="selPeca" required></select>
+      <label for="novaQtd">Nova quantidade em estoque</label>
+      <input type="number" id="novaQtd" min="0" step="1" required placeholder="Ex: 25">
+      <button type="submit" class="btn btn-atualizar">Atualizar estoque</button>
+    </form>
+
+    <p class="titulo-secao" style="margin-top: 2rem;">Visão geral por marca</p>
+    <div class="grid-marcas" id="gridMarcasAdmin"></div>
+    <div class="area-pecas" id="areaPecasAdmin" style="margin-top: 1rem;">
+      <p class="titulo-secao">Selecione uma marca para ver e editar as quantidades.</p>
+      <div class="lista-pecas" id="listaPecasAdmin"></div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>
